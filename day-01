@@ -1,0 +1,7 @@
+//create new project
+composer create-project laravel/laravel student_management
+
+//open that project
+cd student_management
+
+php artisan serve
